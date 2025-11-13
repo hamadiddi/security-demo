@@ -1,0 +1,16 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: YOUR_GOOGLE_CLIENT_ID
+            client-secret: YOUR_GOOGLE_CLIENT_SECRET
+          scope: openid,profile,email
+        provider:
+          google:
+            user-name-attribute: name
+  thymeleaf:
+    cache: false
+server:
+  port: 8080
